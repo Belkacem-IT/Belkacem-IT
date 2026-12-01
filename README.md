@@ -23,7 +23,7 @@
 ### 🛠️ Technologies & outils
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,ts,js,nodejs,java,html,css,linux,git,github,vscode&theme=dark" alt="Compétences"/>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,ts,js,nodejs,java,c,rust,html,css,terraform,linux,git,github,vscode,figma&theme=dark" alt="Compétences"/>
 </p>
 
 ---
