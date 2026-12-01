@@ -1,8 +1,8 @@
-<h1 align="center">Salut, moi c'est Belkacem 👋</h1>
-<h3 align="center">Étudiant en informatique · Futur développeur · Curieux de tout ce qui touche au code</h3>
+<h1 align="center">Salut, moi c'est Belkacem Raber 👋</h1>
+<h3 align="center">Architecte IT & intégrations d'IA · Cybersécurité · DevSecOps</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🎯_Recherche-Stage_/_Alternance-2ea44f?style=for-the-badge" alt="Recherche stage / alternance"/>
+  <img src="https://img.shields.io/badge/🎯_Recherche-Alternance_/_Stage-2ea44f?style=for-the-badge" alt="Recherche alternance / stage"/>
   <img src="https://img.shields.io/badge/📍-France-0055A4?style=for-the-badge" alt="France"/>
 </p>
 
@@ -10,23 +10,21 @@
 
 ### 🧑‍💻 À propos de moi
 
-- 🎓 Étudiant en **[TA FORMATION]** à **[TON ÉCOLE]**
-- 🔭 Je travaille actuellement sur **[TON PROJET DU MOMENT]**
-- 🌱 J'apprends en ce moment **[TECHNO QUE TU APPRENDS]**
-- 💼 Je recherche un **stage** ou une **alternance** à partir de **[DATE]**
+- 🎓 Étudiant en **Master Informatique**, après un premier Master Informatique (option **Réseaux & Systèmes**)
+- 🧠 Mémoire de fin d'études : **détection de malwares dans les réseaux SDN par Deep Learning** (jusqu'à **98 %** de précision)
+- 🛡️ Domaines : **architecture IT**, **cybersécurité**, **IA appliquée**, **DevOps / cloud**
+- 🛠️ Freelance : je conçois des sites et des outils web pour des clients
+- 💼 Je recherche une **alternance** ou un **stage** en architecture IT, cybersécurité ou IA
 - 🚀 Objectif à long terme : créer ma propre entreprise
-- 📫 Me contacter : **[TON EMAIL]**
+- 📫 Me contacter : **contact@raberbelkacem.com**
 
 ---
 
 ### 🛠️ Technologies & outils
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,github,vscode,linux&theme=dark" alt="Compétences"/>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,ts,js,nodejs,java,html,css,linux,git,github,vscode&theme=dark" alt="Compétences"/>
 </p>
-
-<!-- Pour changer les icônes, modifie la liste après "i=" (ex : react,nodejs,php,mysql,docker...)
-     Liste complète : https://github.com/tandpfun/skill-icons#icons-list -->
 
 ---
 
@@ -34,32 +32,25 @@
 
 | Projet | Description | Technos |
 |--------|-------------|---------|
-| [**Projet 1**](https://github.com/Belkacem-IT/projet-1) | Courte description de ce que fait le projet | `Python` `SQL` |
-| [**Projet 2**](https://github.com/Belkacem-IT/projet-2) | Courte description de ce que fait le projet | `HTML` `CSS` `JS` |
-| [**Portfolio**](https://github.com/Belkacem-IT/Belkacem-IT.github.io) | Mon site personnel | `HTML` `CSS` |
-
----
-
-### 📊 Statistiques GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Belkacem-IT&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belkacem-IT&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés"/>
-</p>
+| [**Détection de malwares SDN**](https://github.com/Belkacem-IT/SDN-Malware-Detection-DeepLearning) | Mémoire de Master : détection de malwares dans des réseaux SDN avec un Transformer (ALBERT) et un réseau GRU — 98 % de précision | `Python` `TensorFlow` `Deep Learning` |
+| [**iLovePosts**](https://iloveposts.com) | 22 outils LinkedIn gratuits qui tournent entièrement dans le navigateur : rédaction de posts, carrousels PDF, bannières… | `TypeScript` |
+| **EyesOn — Sentinel-X** | Projet de groupe M1 : supervision IoT industrielle, sécurité Zero-Trust et IA (vision YOLOv8 + maintenance prédictive) | `JavaScript` `IA` `IoT` |
+| **Dressign Image Studio** | Outil Java en ligne de commande pour détourer et retoucher des photos produits, sans IA ni dépendance | `Java` |
+| [**Portfolio**](https://raberbelkacem.com) | Mon site professionnel, en HTML/CSS/JS pur | `HTML` `CSS` `JS` |
 
 ---
 
 ### 🤝 Me retrouver
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/[TON-PROFIL]" target="_blank">
+  <a href="https://www.linkedin.com/in/raber-belkacem-2811b723b" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:[TON EMAIL]">
+  <a href="mailto:contact@raberbelkacem.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://Belkacem-IT.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
+  <a href="https://raberbelkacem.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
