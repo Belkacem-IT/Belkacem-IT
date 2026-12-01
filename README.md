@@ -35,8 +35,9 @@
 | [**Détection de malwares SDN**](https://github.com/Belkacem-IT/SDN-Malware-Detection-DeepLearning) | Mémoire de Master : détection de malwares dans des réseaux SDN avec un Transformer (ALBERT) et un réseau GRU — 98 % de précision | `Python` `TensorFlow` `Deep Learning` |
 | [**iLovePosts**](https://iloveposts.com) | 22 outils LinkedIn gratuits qui tournent entièrement dans le navigateur : rédaction de posts, carrousels PDF, bannières… | `TypeScript` |
 | **EyesOn — Sentinel-X** | Projet de groupe M1 : supervision IoT industrielle, sécurité Zero-Trust et IA (vision YOLOv8 + maintenance prédictive) | `JavaScript` `IA` `IoT` |
-| **Dressign Image Studio** | Outil Java en ligne de commande pour détourer et retoucher des photos produits, sans IA ni dépendance | `Java` |
 | [**Portfolio**](https://raberbelkacem.com) | Mon site professionnel, en HTML/CSS/JS pur | `HTML` `CSS` `JS` |
+
+<p align="center">👉 <b>Pour voir tous mes projets, rendez-vous sur mon portfolio : <a href="https://raberbelkacem.com">raberbelkacem.com</a></b></p>
 
 ---
 
